@@ -1,0 +1,46 @@
+## Setup scoop and install chezmoi
+
+```powershell
+scoop install chezmoi
+```
+
+Read more: [Scoop: Install, Setup and More](https://github.com/purple4pur/dotfiles/wiki/Scoop:-Install,-Setup-and-More)
+
+## Use dotfiles
+
+```powershell
+chezmoi init --apply https://github.com/purple4pur/dotfiles.git # First-time initialization
+chezmoi update                                                  # Pull latest changes
+```
+
+## If you have starship and zoxide installed...
+
+### 1. Open `$PROFILE`
+
+```powershell
+notepad.exe $PROFILE
+```
+
+### 2. Write/Append following lines to `$PROFILE`
+
+```powershell
+$EDITOR = "goneovim.exe" # Optional: if you have goneovim/neovim/... installed. Default is notepad.
+. ~\.config\.powershell_setup.ps1
+```
+
+### 3. Save and Restart powershell
+
+## If you have vim/neovim installed...
+
+```powershell
+cmd /C mklink /J "$env:USERPROFILE\vimfiles" "$env:USERPROFILE\.vim"
+```
+
+## If you have mpv installed...
+
+Assuming that mpv is installed thru scoop,
+
+```powershell
+Remove-Item $env:USERPROFILE\scoop\persist\mpv\portable_config
+cmd /C mklink /J "$env:USERPROFILE\scoop\persist\mpv\portable_config" "$env:USERPROFILE\.config\mpv"
+```
