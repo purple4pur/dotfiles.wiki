@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+[**Scoop: Install, Setup and More**](https://github.com/purple4pur/dotfiles/wiki/Scoop:-Install,-Setup-and-More)
