@@ -44,3 +44,30 @@ scoop config aria2-enabled False
 ### 3. search and install
 
 Search apps on [scoop.sh](https://scoop.sh/) , click to copy, paste into terminal, hit enter, done.
+
+## Useful Apps
+
+### Viewing/Editing
+
+* neovim
+* goneovim
+* quick-picture-viewer
+* pdf-xchange-editor
+* vncviewer
+* rustdesk
+
+### Programming
+
+* many languages...
+* gdb/make/...
+* tabby
+* task
+
+### Other Tools
+
+* starship
+* chezmoi
+* zoxide
+* busybox
+* snipaste-beta
+* winscp
