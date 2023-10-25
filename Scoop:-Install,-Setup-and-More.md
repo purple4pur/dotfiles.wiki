@@ -53,8 +53,9 @@ Search apps on [scoop.sh](https://scoop.sh/) , click to copy, paste into termina
 * goneovim
 * quick-picture-viewer
 * pdf-xchange-editor
-* vncviewer
+* mpv
 * rustdesk
+* vncviewer
 
 ### Programming
 
