@@ -28,7 +28,7 @@ $EDITOR = "goneovim.exe" # Optional: if you have goneovim/neovim/... installed. 
 . ~\.config\.powershell_setup.ps1
 ```
 
-### 3. Save and Restart powershell
+### 3. Save and restart powershell
 
 ## If you have vim/neovim installed...
 
