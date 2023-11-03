@@ -17,7 +17,7 @@ chezmoi update                                                  # Pull latest ch
 
 ### 1. Open `$PROFILE`
 
-> powershell 5 (default builtin version) and newer powershell (7.x) use different PROFILE paths.
+> PowerShell 5 (default builtin version) and newer PowerShell (7.x) use different PROFILE paths.
 
 ```powershell
 notepad.exe $PROFILE
@@ -30,7 +30,7 @@ $EDITOR = "goneovim.exe" # Optional: if you have goneovim/neovim/... installed. 
 . $env:USERPROFILE\.config\.powershell_setup.ps1
 ```
 
-### 3. Save and restart powershell
+### 3. Save and restart PowerShell
 
 ## If you have vim/neovim installed...
 
