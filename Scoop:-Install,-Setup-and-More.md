@@ -71,4 +71,5 @@ Search apps on [scoop.sh](https://scoop.sh/) , click to copy, paste into termina
 * zoxide
 * busybox
 * snipaste-beta
+* eartrumpet
 * winscp
