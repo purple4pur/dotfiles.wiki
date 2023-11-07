@@ -27,7 +27,7 @@ setenv RAI /RaiDriver/engineers/<NAME> # connect PC and server, available only o
    git clone /share/traffic/<NAME>/chezmoi
    ```
 
-### Update changes
+### Update Changes
 
 1. Overwrite `$RAI/share/chezmoi` (thru winscp)
 2. In **JS02** :
@@ -43,3 +43,34 @@ setenv RAI /RaiDriver/engineers/<NAME> # connect PC and server, available only o
    cd ~/chezmoi
    git pull
    ```
+
+## Setup Symlinks
+
+Only needed for first-time setup. **May need to remove existing old files/folders first.**
+
+### vim
+
+```tcsh
+ln -s ~/chezmoi/dot_vimrc ~/.vimrc
+ln -s ~/chezmoi/dot_vim ~/.vim
+```
+
+### shell configs
+
+```tcsh
+ln -s ~/chezmoi/dot_config/dot_tcsh_setup ~/.config/.tcsh_setup
+ln -s ~/chezmoi/dot_config/dot_bash_setup ~/.config/.bash_setup
+```
+
+Then append to `.*rc` :
+
+```tcsh
+source ~/.config/.tcsh_setup # append to ~/.tcshrc
+source ~/.config/.bash_setup # append to ~/.bashrc
+```
+
+### xfce4-terminal theme
+
+```tcsh
+ln -s ~/chezmoi/dot_config/xfce4/private_terminal/colorschemes ~/.config/xfce4/terminal/colorschemes
+```
