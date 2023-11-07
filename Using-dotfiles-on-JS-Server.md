@@ -29,15 +29,16 @@ setenv RAI /RaiDriver/engineers/<NAME> # connect PC and server, available only o
 
 ### Update Changes
 
-1. Overwrite `$RAI/share/chezmoi` (thru winscp)
-2. In **JS02** :
+1. Update local chezmoi folder
+2. Overwrite `$RAI/share/chezmoi` with local (thru winscp)
+3. In **JS02** :
 
    ```tcsh
    cd $SHARE/chezmoi
    git pull
    ```
 
-3. In **all servers** :
+4. In **all servers** :
 
    ```tcsh
    cd ~/chezmoi
