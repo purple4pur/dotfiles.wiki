@@ -1,6 +1,7 @@
 ## Using dotfiles
 
 * [**Using dotfiles on Windows**](https://github.com/purple4pur/dotfiles/wiki/Using-dotfiles-on-Windows)
+* [**Using dotfiles on JS Server**](https://github.com/purple4pur/dotfiles/wiki/Using-dotfiles-on-JS-Server)
 
 ## Others
 
