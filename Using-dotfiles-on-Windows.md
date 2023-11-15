@@ -1,4 +1,6 @@
-## Setup scoop and install chezmoi
+> Tested on Windows 10
+
+## Setup Scoop and Install chezmoi
 
 ```powershell
 scoop install chezmoi
