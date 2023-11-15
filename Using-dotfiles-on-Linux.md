@@ -16,14 +16,8 @@ chezmoi update                                                  # Pull latest ch
 ## Install Starship and zoxide
 
 ```bash
-sudo snap install starship zoxide
-```
-
-If failed, zoxide can be installed by:
-
-```bash
-# this will install only for current user
-curl -sS https://webinstall.dev/zoxide | bash
+sudo snap install starship
+curl -sS https://webinstall.dev/zoxide | bash # this install only for current user
 ```
 
 ## Setup Shell config
