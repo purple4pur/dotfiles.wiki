@@ -38,6 +38,7 @@ $EDITOR = "goneovim.exe" # Optional: if you have goneovim/neovim/... installed. 
 
 ```powershell
 cmd /C mklink /J "$env:USERPROFILE\vimfiles" "$env:USERPROFILE\.vim"
+cmd /C mklink /J "$env:LOCALAPPDATA\nvim" "$env:USERPROFILE\.config\nvim"
 ```
 
 ## If you have mpv installed...
