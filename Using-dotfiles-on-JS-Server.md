@@ -49,7 +49,7 @@ setenv RAI /RaiDriver/engineers/<NAME> # connect PC and server, available only o
 
 Only needed for first-time setup. **May need to remove existing old files/folders first.**
 
-Pay attention to submodules! For now there's no good solution to sync submodules. Copy and paste submodule contents manually.
+Pay attention to submodules! For now there's no good solution to sync submodules. **Copy and paste submodule contents manually.**
 
 ### vim
 
