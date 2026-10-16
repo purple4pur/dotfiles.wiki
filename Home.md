@@ -1,4 +1,4 @@
-## Usful Links
+## Useful Links
 
 - [Using dotfiles on Linux](https://github.com/purple4pur/dotfiles/blob/master/docs/using-dotfiles-on-linux.md)
 - [Using dotfiles on Windows](https://github.com/purple4pur/dotfiles/blob/master/docs/using-dotfiles-on-windows.md)
